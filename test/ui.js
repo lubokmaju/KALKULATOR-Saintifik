@@ -1,6 +1,6 @@
 const run=require('./shots.js');const assert=require('assert');
 run(async b=>{const ctx=await b.newContext({viewport:{width:360,height:680},deviceScaleFactor:2,hasTouch:true});const p=await ctx.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>m.type()==='error'&&errs.push(m.text()));
-await p.goto('http://localhost:8123/kalkulator-saintifik/');await p.waitForTimeout(400);
+await p.goto('http://localhost:8123/KALKULATOR-Saintifik/');await p.waitForTimeout(400);
 const k=async s=>{for(const x of s.split(' '))await p.click(/^[lurd]$/.test(x)?`[data-d=${x}]`:`[data-k="${x}"]`)};
 const res=()=>p.$eval('.now .res',e=>e.textContent.replace(/\u00a0/g,' ')).catch(()=>null);let n=0,bad=0;
 const t=async(name,keys,want)=>{await k('ac '+keys);const r=await res();if(r!==want){bad++;console.log('FAIL',name,JSON.stringify(r),'want',want)}else n++};

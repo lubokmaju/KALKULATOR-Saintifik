@@ -2,7 +2,7 @@
 
 Kalkulator saintifik untuk pelajar sekolah menengah, dengan 10 tema warna. Boleh dipasang pada skrin utama telefon dan berfungsi tanpa internet.
 
-Buka: https://lubokmaju.github.io/kalkulator-saintifik/
+Buka: https://lubokmaju.github.io/KALKULATOR-Saintifik/
 
 ## Pasang di Android
 
